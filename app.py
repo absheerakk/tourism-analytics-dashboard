@@ -19,7 +19,7 @@ st.markdown(
 
     /* Sidebar background */
     [data-testid="stSidebar"] {
-        background-color: #2E4053;
+        background-color: #1E293B;
     }
 
     /* Sidebar text color */
